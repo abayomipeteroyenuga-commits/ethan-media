@@ -28,4 +28,4 @@ This is the public-facing visual foundation. Article cards and programme descrip
 Create a new GitHub repository named `ethan-digitals-media`, push this project to its `main` branch, then import it into Vercel. Add `media.ethandigitals.org` in the Vercel project's Domains settings and configure the DNS record shown by Vercel at your DNS provider.
 
 ## Brand assets
-Replace the text-based ED mark in `app/page.tsx` with the approved official ETHAN DIGITALS logo asset when it is available in the project files. Do not substitute the Ethan Digital Academy logo.
+The supplied ETHAN DIGITALS MEDIA logo is included at `public/ethan-digitals-media-logo.png` and is used in the site header and footer.
